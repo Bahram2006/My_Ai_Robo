@@ -1,14 +1,14 @@
-# Alparslan Myradow — 3D Robot Taslamasyna Goşant
+# Alparslan Myradow — 3D Robot Project Contribution
 
-**Awtor / Goşant goşujy:** Alparslan Myradow  
-**Ammar:** `pp2561291-oss/My_Ai_Robo` (fork edilen nusga)  
-**Esasy iş:** Blender-de 3D robot taslamasynyň döredilmegi  
+**Author / Contributor:** Alparslan Myradow  
+**Repository:** `pp2561291-oss/My_Ai_Robo` (forked copy)  
+**Main Work:** Creating the 3D robot model/project in Blender  
 
-## Eden işlerim
-- **Blender 3D modeli:** Robotyň esasy 3D görnüşini we gurluşyny Blender-de ýasadym.
-- **GitHub taýýarlygy:** Taslamanyň nusgasyny öz hasabyma *fork* edip, goşantlary tertipli goşmaga taýýarladym.
+## What I Have Done
+- **Blender 3D Model:** Created the base 3D robot model and structure in Blender.
+- **GitHub Setup:** Forked the repository to my account to prepare organized contributions.
 
-## Indiki üýtgeşmeler we meýilnama
-- **Modeli we teksturalary kämilleşdirmek:** Blender-de robotyň detallaryny, bogunlaryny (rigging/animasiýa taýýarlygyny) we materiallaryny has hem takyklaşdyrmak.
-- **Hereket we AI integrasiýasy:** Robotyň hereketlerini, dolandyryş logikasyny we AI özüni alyp barşyny ädimme-ädim ösdürmek.
-- **Ammara ýüklemek we Pull Request:** Täze üýtgeşmeleri we faýllary *commit* edip, *Pull Request* arkaly esasy taslama ugratmak.
+## Upcoming Changes & Plan
+- **Refine Model & Materials:** Improve details, joints (rigging/animation readiness), and materials in Blender.
+- **Movement & AI Integration:** Develop robot movement, control logic, and AI behavior step by step.
+- **Commit & Pull Request:** Commit new changes and files, then submit them to the main project via Pull Request.
